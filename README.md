@@ -1,6 +1,8 @@
-# Planet X | Where would Planet Nine be?
+# Planet X | The Search for Planet Nine
 
 **Adrian Dunkley · 3 December 2026 study**
+
+*An AI-Agent Evidence Pool over Orbital Clustering, Ephemeris and Survey Constraints*
 
 The strongest part of the study’s modelled sky distribution falls in Taurus, near Aldebaran and the Hyades, for 3 January 2027. That region assumes Planet Nine exists and follows the class of orbits modelled by Brown and Batygin. The same study found that five objects added to the sample since 2021 gave little support to the original clustering direction. [Read the study](https://climatephysicsai.com/papers/planet-nine/paper/).
 
@@ -46,6 +48,10 @@ The Rayleigh p-value rose from 0.0059 for the original eleven objects to 0.014 f
 ## Limits and follow-up
 
 The sky map is conditional on the Brown–Batygin orbit model and the study’s treatment of the ephemeris constraint as direction-independent. The clustering tests lack a survey-selection correction. The survey flags reflect the searches included in the Caltech reference population, and the reduced N-body model omits Neptune. A follow-up could model the selection of each survey and retest clustering as distant objects receive better orbital measurements. Confirmation of a planet would require repeat observations of a moving object consistent with the same orbit. [Study discussion and limitations](https://climatephysicsai.com/papers/planet-nine/paper/).
+
+## Archival follow-up
+
+We scanned 51 calibrated Pan-STARRS1 and ZTF exposures along one representative orbit, recalculating the apparent position for each observation date. No signal repeated above the detection threshold. The deepest local measurement was about r = 22.54 at 5σ, leaving little sensitivity to the representative model at a trial r magnitude of 23.4. [Read the imaging supplement](https://climatephysicsai.com/papers/planet-nine/imaging/) · [Inspect the exposure manifest and measurements](imaging/).
 
 ## Paper, animation and materials
 
