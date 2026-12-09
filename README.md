@@ -4,6 +4,12 @@
 
 The strongest part of the study’s modelled sky distribution falls in Taurus, near Aldebaran and the Hyades, for 3 January 2027. That region assumes Planet Nine exists and follows the class of orbits modelled by Brown and Batygin. The same study found that five objects added to the sample since 2021 gave little support to the original clustering direction. [Read the study](https://climatephysicsai.com/papers/planet-nine/paper/).
 
+![Excerpt from the ClimatePhysicsAI tour showing the modelled Planet Nine search region in Taurus](assets/planet-nine-taurus.gif)
+
+*The shaded box shows the model’s highest-density sky band across its 68% distance interval. The pink marker illustrates one possible orbit. [Watch the live 3D tour](https://climatephysicsai.com/papers/planet-nine/).*
+
+Visualisation by Adrian Dunkley for ClimatePhysicsAI. The excerpt uses Solar System Scope’s Milky Way texture ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and the Hipparcos and Tycho star catalogues via [d3-celestial](https://github.com/ofrohn/d3-celestial). [Texture source](https://www.solarsystemscope.com/textures/).
+
 ## Research questions
 
 1. If Planet Nine exists, where would the published orbit model place it after accounting for survey searches and planetary-ranging constraints?
@@ -34,6 +40,8 @@ The strongest part of the study’s modelled sky distribution falls in Taurus, n
 | Change in apparent position over the study month | About two arcminutes, driven mainly by Earth’s motion. |
 
 The Rayleigh p-value rose from 0.0059 for the original eleven objects to 0.014 for all sixteen, and to 0.069 for eighteen under looser orbit-quality cuts. The five additions had an out-of-sample p-value of 0.54 when tested against the original direction. The small sample limits what this comparison can establish. [Study results and figures](https://climatephysicsai.com/papers/planet-nine/paper/).
+
+[View the study’s sky-density map and credible contours](assets/planet-nine-sky-density.png).
 
 ## Limits and follow-up
 
